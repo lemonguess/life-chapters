@@ -1,0 +1,4 @@
+interface:
+  display_name: "Life Chapters · Year-End Interview"
+  short_description: "Turn a conversation about your year into a piece in your own voice"
+  default_prompt: "Use $year-end-interview to help me look back on the year and write a year-end reflection."
